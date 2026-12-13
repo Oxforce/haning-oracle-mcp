@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "obi-open-mcp"
+version = "0.1.0"
+description = "HANING 甲骨文资料库（Haning Oracle Archive & MCP）：开源只读甲骨文辞例检索库与 MCP 服务"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+dependencies = []
+keywords = ["oracle-bone-inscriptions", "epigraphy", "digital-humanities", "MCP", "SQLite", "haning"]
+
+[project.urls]
+Homepage = "https://oracle.haning.me/"
+Repository = "https://github.com/Oxforce/haning-oracle-mcp"
+Issues = "https://github.com/Oxforce/haning-oracle-mcp/issues"
+Documentation = "https://oracle.haning.me/open"
+
+[project.scripts]
+obi-open-mcp = "obi_open_mcp.cli:main"
+haning-oracle-mcp = "obi_open_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

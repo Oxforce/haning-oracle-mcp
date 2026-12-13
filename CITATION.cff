@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "引用此工具请注明版本和构建号，并按 DATA_LICENSE.md 署名所用数据。"
+title: "HANING 甲骨文资料库（Haning Oracle Archive & MCP）"
+type: software
+version: "0.1.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/Oxforce/haning-oracle-mcp"
+url: "https://oracle.haning.me/"
+abstract: "用 AI 探索古老文明——知来处，方见未来。公开构建 9fa1685fea68，含只读 MCP、辞例检索、标准子字形、可回查证据卡与公开检索基准。"
+keywords:
+  - "Oracle bone inscriptions"
+  - "Epigraphy"
+  - "Digital humanities"
+  - "Model Context Protocol"
+  - "Haning"
+authors:
+  - name: "Haning"
+license: Apache-2.0
+references:
+  - type: data
+    title: "Oracle Bone Inscriptions Multi-modal Dataset (OBIMD)"
+    authors:
+      - family-names: "Li"
+        given-names: "Bang"
+      - family-names: "Luo"
+        given-names: "Donghao"
+      - family-names: "Liang"
+        given-names: "Yujie"
+    url: "https://huggingface.co/datasets/KLOBIP/OBIMD"
+  - type: data
+    title: "SEOBI v1.0.0"
+    authors:
+      - family-names: "CAI"
+        given-names: "JIAZE"
+    doi: "10.5281/zenodo.19382489"
+# 正式存档取得本项目 DOI 后，在此添加顶层 doi 字段。

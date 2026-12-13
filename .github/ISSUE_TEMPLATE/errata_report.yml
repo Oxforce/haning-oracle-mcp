@@ -1,0 +1,46 @@
+name: 数据勘误
+description: 定位上游记录并附核验依据
+title: "[数据勘误] "
+body:
+  - type: input
+    id: build
+    attributes:
+      label: 构建号
+    validations:
+      required: true
+  - type: input
+    id: piece
+    attributes:
+      label: 片号（如适用）
+    validations:
+      required: false
+  - type: input
+    id: char_or_shuowen
+    attributes:
+      label: 字头号或《说文》条目号（如适用）
+    validations:
+      required: false
+  - type: input
+    id: sentence
+    attributes:
+      label: 句号（如适用）
+    validations:
+      required: false
+  - type: input
+    id: position
+    attributes:
+      label: 字位号（如适用）
+    validations:
+      required: false
+  - type: input
+    id: upstream
+    attributes:
+      label: 上游来源
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 问题与核验出处
+    validations:
+      required: true

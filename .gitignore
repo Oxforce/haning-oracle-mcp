@@ -1,0 +1,11 @@
+*.sqlite
+*.sqlite-*
+*.db
+release_assets/*.sqlite
+dist/
+build/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

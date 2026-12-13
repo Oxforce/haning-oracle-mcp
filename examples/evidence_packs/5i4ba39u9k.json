@@ -1,0 +1,2575 @@
+{
+  "header": {
+    "build_id": "9fa1685fea68",
+    "char_id": "OBIMD_M:5i4ba39u9k",
+    "native_code": "5i4ba39u9k",
+    "boundary_code": "PLATFORM_UNEXPLAINED",
+    "platform_reference": null,
+    "boundary_statement": "上游平台标注为未释，不代表学界公认未识。",
+    "coverage": {
+      "pieces": 10077,
+      "inscription_sentences": 17150,
+      "attested_heads": 1730
+    },
+    "counts": {
+      "occurrences": 20,
+      "pieces": 19,
+      "sentence_groups": 20,
+      "inscription_sentences": 20,
+      "strict_sentences": 4,
+      "relaxed_sentences": 8,
+      "distinct_normalized_texts": 20
+    },
+    "sentence_marks": {
+      "missing_slot_count": 30,
+      "unlabeled_box_count": 4,
+      "damaged_mark_count": 0,
+      "disputed_mark_count": 1,
+      "mismatch_mark_count": 0
+    },
+    "target_marks": {
+      "-1": 20,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "sources": [
+      {
+        "source_id": "OBIMD",
+        "version": "4820d2f11a8f45f3347591fdcd5f6466706b0dce",
+        "attribution_text": "Li Bang、Luo Donghao、Liang Yujie 等，Oracle Bone Inscriptions Multi-modal Dataset（OBIMD），https://huggingface.co/datasets/KLOBIP/OBIMD ，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本项目选取字头、辞例与标准子字图，依标注坐标合成版式。"
+      },
+      {
+        "source_id": "SEOBI",
+        "version": "v1.0.0",
+        "attribution_text": "CAI, JIAZE，SEOBI v1.0.0，https://doi.org/10.5281/zenodo.19382489 ，CC BY 4.0（https://creativecommons.org/licenses/by/4.0/）。本项目对齐句级转写、分期类组、正向主题与实体提及，保留规则来源 rule_hit 与置信档 confidence，并汇总片级分布。"
+      }
+    ]
+  },
+  "glyphs": [
+    {
+      "sub_char_code": "5i4ba39u9k",
+      "rel_image_path": "glyphs_std/5i4ba39u9k.png",
+      "image_sha256": "1645de300ccb0fab40758c86e1fd4b66ed24a902ad7cc994e54de761bfcbe38b"
+    },
+    {
+      "sub_char_code": "fpyw0kgyoa",
+      "rel_image_path": "glyphs_std/fpyw0kgyoa.png",
+      "image_sha256": "fb49f5763f04d510df04c2e96b36e1934ed69741b0394f51a17bd18153903241"
+    }
+  ],
+  "annotations": {
+    "note": "仅正向主题标注，未标不能视为无关。实体含规则自动抽取项，rule_hit 与 confidence 沿用上游。",
+    "periods": [
+      {
+        "period_class": "典賓",
+        "major_group": "賓組",
+        "occurrences": 18,
+        "sentence_ids": [
+          "H11711#0",
+          "H14331#0",
+          "H14331#1",
+          "H15216#0",
+          "H15600#1",
+          "H15603#0",
+          "H17007#0",
+          "H17222#0",
+          "H17225#0",
+          "H17232#0",
+          "H17234#1",
+          "H17235#0",
+          "H17237#0",
+          "H17238#0",
+          "H17240#0",
+          "H17248#2",
+          "H17391#1",
+          "H2585#0"
+        ],
+        "pieces": 17
+      },
+      {
+        "period_class": "賓一",
+        "major_group": "賓組",
+        "occurrences": 1,
+        "sentence_ids": [
+          "H14476#0"
+        ],
+        "pieces": 1
+      },
+      {
+        "period_class": "賓出",
+        "major_group": "賓組",
+        "occurrences": 1,
+        "sentence_ids": [
+          "H17247#0"
+        ],
+        "pieces": 1
+      }
+    ],
+    "themes": [
+      {
+        "theme": "ritual",
+        "records": 7,
+        "sentence_ids": [
+          "H14331#1",
+          "H14476#0",
+          "H15600#1",
+          "H15603#0",
+          "H17225#0",
+          "H17240#0",
+          "H17247#0"
+        ]
+      },
+      {
+        "theme": "spatial",
+        "records": 1,
+        "sentence_ids": [
+          "H14331#1"
+        ]
+      }
+    ],
+    "entities": [
+      {
+        "canonical_name": "Prince",
+        "entity_type": "human",
+        "entity_role": "agent",
+        "rule_hit": "living_prince_pattern",
+        "confidence": "low",
+        "records": 1,
+        "sentence_ids": [
+          "H11711#0"
+        ]
+      },
+      {
+        "canonical_name": "Prince",
+        "entity_type": "human",
+        "entity_role": "agent",
+        "rule_hit": "living_prince_pattern",
+        "confidence": "medium",
+        "records": 1,
+        "sentence_ids": [
+          "H17238#0"
+        ]
+      },
+      {
+        "canonical_name": "Wu Ding",
+        "entity_type": "human",
+        "entity_role": "agent",
+        "rule_hit": "living_king_alone",
+        "confidence": "low",
+        "records": 3,
+        "sentence_ids": [
+          "H17222#0",
+          "H17225#0",
+          "H17232#0"
+        ]
+      },
+      {
+        "canonical_name": "岳",
+        "entity_type": "deity",
+        "entity_role": "ritual_recipient",
+        "rule_hit": "deity",
+        "confidence": "high",
+        "records": 1,
+        "sentence_ids": [
+          "H14476#0"
+        ]
+      },
+      {
+        "canonical_name": "帚好",
+        "entity_type": "human",
+        "entity_role": "agent",
+        "rule_hit": "living_named_person",
+        "confidence": "high",
+        "records": 1,
+        "sentence_ids": [
+          "H17391#1"
+        ]
+      },
+      {
+        "canonical_name": "殻",
+        "entity_type": "human",
+        "entity_role": "agent",
+        "rule_hit": "living_named_person",
+        "confidence": "high",
+        "records": 2,
+        "sentence_ids": [
+          "H17222#0",
+          "H17235#0"
+        ]
+      }
+    ]
+  },
+  "parallels": {
+    "A1": {
+      "records": []
+    },
+    "A2": {
+      "records": []
+    },
+    "A3": {
+      "records": [
+        {
+          "aid": 90,
+          "rule_version": "W2.1",
+          "left": {
+            "sentence_id": "H14331#0",
+            "piece_id": "H14331",
+            "obimd_text_ref": "東[5i4ba39u9k]"
+          },
+          "right": {
+            "sentence_id": "H14331#2",
+            "piece_id": "H14331",
+            "obimd_text_ref": "羊卯"
+          },
+          "edits": [
+            {
+              "step": 0,
+              "left_occ_id": 35070,
+              "right_occ_id": 35080,
+              "target_in_edit": 0
+            },
+            {
+              "step": 1,
+              "left_occ_id": 35071,
+              "right_occ_id": 35081,
+              "target_in_edit": 1
+            }
+          ]
+        }
+      ]
+    },
+    "B": {
+      "records": [
+        {
+          "bid": 196,
+          "rule_version": "W2.1",
+          "left": {
+            "sentence_id": "H10711#0",
+            "piece_id": "H10711",
+            "obimd_text_ref": "□其𣎆"
+          },
+          "right": {
+            "sentence_id": "H17232#0",
+            "piece_id": "H17232",
+            "obimd_text_ref": "□[5i4ba39u9k]𣎆王占曰𣎆"
+          },
+          "edits": [
+            {
+              "step": 1,
+              "left_occ_id": 28289,
+              "right_occ_id": 44398,
+              "target_in_edit": 1
+            }
+          ]
+        },
+        {
+          "bid": 198,
+          "rule_version": "W2.1",
+          "left": {
+            "sentence_id": "H17232#0",
+            "piece_id": "H17232",
+            "obimd_text_ref": "□[5i4ba39u9k]𣎆王占曰𣎆"
+          },
+          "right": {
+            "sentence_id": "H18456#0",
+            "piece_id": "H18456",
+            "obimd_text_ref": "□斧𣎆"
+          },
+          "edits": [
+            {
+              "step": 1,
+              "left_occ_id": 44398,
+              "right_occ_id": 73511,
+              "target_in_edit": 1
+            }
+          ]
+        },
+        {
+          "bid": 903,
+          "rule_version": "W2.1",
+          "left": {
+            "sentence_id": "H13238#0",
+            "piece_id": "H13238",
+            "obimd_text_ref": "貞□于岳"
+          },
+          "right": {
+            "sentence_id": "H14476#0",
+            "piece_id": "H14476",
+            "obimd_text_ref": "□[5i4ba39u9k]岳"
+          },
+          "edits": [
+            {
+              "step": 1,
+              "left_occ_id": 33078,
+              "right_occ_id": 35516,
+              "target_in_edit": 1
+            }
+          ]
+        },
+        {
+          "bid": 905,
+          "rule_version": "W2.1",
+          "left": {
+            "sentence_id": "H14476#0",
+            "piece_id": "H14476",
+            "obimd_text_ref": "□[5i4ba39u9k]岳"
+          },
+          "right": {
+            "sentence_id": "H30329#2",
+            "piece_id": "H30329",
+            "obimd_text_ref": "□即岳"
+          },
+          "edits": [
+            {
+              "step": 1,
+              "left_occ_id": 35516,
+              "right_occ_id": 80817,
+              "target_in_edit": 1
+            }
+          ]
+        },
+        {
+          "bid": 1391,
+          "rule_version": "W2.1",
+          "left": {
+            "sentence_id": "H17240#0",
+            "piece_id": "H17240",
+            "obimd_text_ref": "貞告[5i4ba39u9k]于□"
+          },
+          "right": {
+            "sentence_id": "H6803#0",
+            "piece_id": "H6803",
+            "obimd_text_ref": "貞告方于□"
+          },
+          "edits": [
+            {
+              "step": 1,
+              "left_occ_id": 44450,
+              "right_occ_id": 19897,
+              "target_in_edit": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "context": {
+    "same_slot": [
+      {
+        "char_id": "OBIMD_M:0avi2tcy0g",
+        "occurrences": 4,
+        "shared_slots": 3,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H17247#0",
+        "example_sentence_id": "H5818#0"
+      },
+      {
+        "char_id": "OBIMD_M:0cwxw7rveh",
+        "occurrences": 5,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H32330#2"
+      },
+      {
+        "char_id": "OBIMD_M:0h1vf0twxr",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H6754#0"
+      },
+      {
+        "char_id": "OBIMD_M:0kcfgksim7",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H17100#0"
+      },
+      {
+        "char_id": "OBIMD_M:0kg5dhdk4s",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H26017#0"
+      },
+      {
+        "char_id": "OBIMD_M:0tk0pmitom",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H25235#1"
+      },
+      {
+        "char_id": "OBIMD_M:0u6c7rk2ux",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H2053#0"
+      },
+      {
+        "char_id": "OBIMD_M:0uhj5zj3ce",
+        "occurrences": 11,
+        "shared_slots": 5,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H13483#0"
+      },
+      {
+        "char_id": "OBIMD_M:0wfbo7ml5k",
+        "occurrences": 3,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H11999#1"
+      },
+      {
+        "char_id": "OBIMD_M:0xcwx8sf6z",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H18385#0"
+      },
+      {
+        "char_id": "OBIMD_M:0yj8abtf8t",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "OBIMD_M:jjm889wxay",
+        "target_sentence_id": "H17240#0",
+        "example_sentence_id": "H805#0"
+      },
+      {
+        "char_id": "OBIMD_M:16xzhmtg43",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H869#0"
+      },
+      {
+        "char_id": "OBIMD_M:188qgh86vq",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H5476#0"
+      },
+      {
+        "char_id": "OBIMD_M:1k9ogi7w79",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H15328#0"
+      },
+      {
+        "char_id": "OBIMD_M:1ooijljqrv",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H5317#0"
+      },
+      {
+        "char_id": "OBIMD_M:1rzrhj2j4j",
+        "occurrences": 23,
+        "shared_slots": 3,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H10178#1"
+      },
+      {
+        "char_id": "OBIMD_M:1s5t2e9cdw",
+        "occurrences": 4,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H5049#0"
+      },
+      {
+        "char_id": "OBIMD_M:1u3e5w4k2u",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H6992#0"
+      },
+      {
+        "char_id": "OBIMD_M:1wismy95hz",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H15259#0"
+      },
+      {
+        "char_id": "OBIMD_M:2bcwadfq0r",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H14917#0"
+      },
+      {
+        "char_id": "OBIMD_M:2kvlcqk9xy",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H17103#0"
+      },
+      {
+        "char_id": "OBIMD_M:2rptsk0t7g",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H19440#0"
+      },
+      {
+        "char_id": "OBIMD_M:353gxm6hd4",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H21131#0"
+      },
+      {
+        "char_id": "OBIMD_M:3drbkkpjwi",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H24380#0"
+      },
+      {
+        "char_id": "OBIMD_M:446qjw4xgi",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3270#0"
+      },
+      {
+        "char_id": "OBIMD_M:49wngttuec",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H35740#0"
+      },
+      {
+        "char_id": "OBIMD_M:4edy4f0uol",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H12#2"
+      },
+      {
+        "char_id": "OBIMD_M:4eiujvozyl",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H5662#0"
+      },
+      {
+        "char_id": "OBIMD_M:4jn67lbqhb",
+        "occurrences": 32,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H10272#0"
+      },
+      {
+        "char_id": "OBIMD_M:4lgdy5a4ta",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H14940#0"
+      },
+      {
+        "char_id": "OBIMD_M:4n6v7cj6m9",
+        "occurrences": 3,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H24370#1"
+      },
+      {
+        "char_id": "OBIMD_M:4r0g6bx5rc",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H1547#0"
+      },
+      {
+        "char_id": "OBIMD_M:4vpgmxwaa2",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H21374#0"
+      },
+      {
+        "char_id": "OBIMD_M:4ytix1aozf",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H32962#0"
+      },
+      {
+        "char_id": "OBIMD_M:50z922qja8",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H1415#0"
+      },
+      {
+        "char_id": "OBIMD_M:51laoswrwb",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H7006#0"
+      },
+      {
+        "char_id": "OBIMD_M:52a130pcmy",
+        "occurrences": 19,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H29714#0"
+      },
+      {
+        "char_id": "OBIMD_M:55qv0winah",
+        "occurrences": 11,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H11977#0"
+      },
+      {
+        "char_id": "OBIMD_M:59km3f155u",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H7281#0"
+      },
+      {
+        "char_id": "OBIMD_M:5n30uigzj6",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H9129#0"
+      },
+      {
+        "char_id": "OBIMD_M:5ntior2ch1",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:h9hoshfwwj",
+        "target_sentence_id": "H15603#0",
+        "example_sentence_id": "H15450#0"
+      },
+      {
+        "char_id": "OBIMD_M:5wxvkutef7",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H21308#0"
+      },
+      {
+        "char_id": "OBIMD_M:5xzg937unb",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H14083#0"
+      },
+      {
+        "char_id": "OBIMD_M:66iowpdbuc",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H8946#0"
+      },
+      {
+        "char_id": "OBIMD_M:6dnfyfs9ol",
+        "occurrences": 5,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H23803#0"
+      },
+      {
+        "char_id": "OBIMD_M:6ewkk2w7r1",
+        "occurrences": 12,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10649#0"
+      },
+      {
+        "char_id": "OBIMD_M:6m1qvxsh3e",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H13006#0"
+      },
+      {
+        "char_id": "OBIMD_M:6p9s6p6wyb",
+        "occurrences": 5,
+        "shared_slots": 4,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H6621#0"
+      },
+      {
+        "char_id": "OBIMD_M:6vdibqvqd8",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3062#0"
+      },
+      {
+        "char_id": "OBIMD_M:6wyksx413f",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H7660#1"
+      },
+      {
+        "char_id": "OBIMD_M:73ru6libmk",
+        "occurrences": 15,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H11709#0"
+      },
+      {
+        "char_id": "OBIMD_M:74alaf1szs",
+        "occurrences": 6,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H23739#2"
+      },
+      {
+        "char_id": "OBIMD_M:7azc4262oo",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H17088#0"
+      },
+      {
+        "char_id": "OBIMD_M:7es6m890l4",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H9037#1"
+      },
+      {
+        "char_id": "OBIMD_M:7f1o1pqd9w",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H10262#0"
+      },
+      {
+        "char_id": "OBIMD_M:7grlc2aopw",
+        "occurrences": 6,
+        "shared_slots": 4,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H30292#0"
+      },
+      {
+        "char_id": "OBIMD_M:7gvythc7mi",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H21297#0"
+      },
+      {
+        "char_id": "OBIMD_M:7h3wu2xyyf",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H17421#0"
+      },
+      {
+        "char_id": "OBIMD_M:7ls5j1vbpq",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10380#0"
+      },
+      {
+        "char_id": "OBIMD_M:7mtakgmbba",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H3942#0"
+      },
+      {
+        "char_id": "OBIMD_M:7wrt6jfhfq",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H33198#0"
+      },
+      {
+        "char_id": "OBIMD_M:85y9jx9o86",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:m32ngscsu1",
+        "target_sentence_id": "H17232#0",
+        "example_sentence_id": "H18456#0"
+      },
+      {
+        "char_id": "OBIMD_M:89m3dkhxyy",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H14891#0"
+      },
+      {
+        "char_id": "OBIMD_M:8lxqk97zyh",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H19659#0"
+      },
+      {
+        "char_id": "OBIMD_M:8sbbzthl9w",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10666#0"
+      },
+      {
+        "char_id": "OBIMD_M:90zmojjf7j",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H29780#0"
+      },
+      {
+        "char_id": "OBIMD_M:9xhq4zclpe",
+        "occurrences": 9,
+        "shared_slots": 4,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H35414#0"
+      },
+      {
+        "char_id": "OBIMD_M:9y6qgnclpk",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3090#0"
+      },
+      {
+        "char_id": "OBIMD_M:9ypw4dceci",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H14312#0"
+      },
+      {
+        "char_id": "OBIMD_M:a0xx5u34nm",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H8082#0"
+      },
+      {
+        "char_id": "OBIMD_M:a1lmo1xxj5",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H3211#0"
+      },
+      {
+        "char_id": "OBIMD_M:a73fq76370",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H2724#0"
+      },
+      {
+        "char_id": "OBIMD_M:a8n7ywfrd3",
+        "occurrences": 5,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H25634#3"
+      },
+      {
+        "char_id": "OBIMD_M:akwyl4gzy2",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H25221#0"
+      },
+      {
+        "char_id": "OBIMD_M:anku02zxgu",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H21051#0"
+      },
+      {
+        "char_id": "OBIMD_M:aoaipuy20h",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H22852#0"
+      },
+      {
+        "char_id": "OBIMD_M:aq5aoy9xbp",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10398#0"
+      },
+      {
+        "char_id": "OBIMD_M:ar259dtulv",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H6538#0"
+      },
+      {
+        "char_id": "OBIMD_M:auprttukg2",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H7025#0"
+      },
+      {
+        "char_id": "OBIMD_M:ay8mkydpb2",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H1343#0"
+      },
+      {
+        "char_id": "OBIMD_M:b1pjnbqrdr",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H10409#0"
+      },
+      {
+        "char_id": "OBIMD_M:bbf56n4pg9",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:m32ngscsu1",
+        "target_sentence_id": "H17232#0",
+        "example_sentence_id": "H3117#0"
+      },
+      {
+        "char_id": "OBIMD_M:bey28jrhwu",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H17247#0",
+        "example_sentence_id": "H33230#0"
+      },
+      {
+        "char_id": "OBIMD_M:bh3e3oql61",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H2933#1"
+      },
+      {
+        "char_id": "OBIMD_M:bke9bjpf9r",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H7406#0"
+      },
+      {
+        "char_id": "OBIMD_M:bnzum9xkvt",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H14753#0"
+      },
+      {
+        "char_id": "OBIMD_M:c3d4dbun3t",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H20042#0"
+      },
+      {
+        "char_id": "OBIMD_M:c40r3zyq5t",
+        "occurrences": 5,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H24865#0"
+      },
+      {
+        "char_id": "OBIMD_M:cixqnyxp9v",
+        "occurrences": 79,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H22901#0"
+      },
+      {
+        "char_id": "OBIMD_M:ctejf56of8",
+        "occurrences": 5,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H20183#0"
+      },
+      {
+        "char_id": "OBIMD_M:cv483h1fw2",
+        "occurrences": 12,
+        "shared_slots": 5,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H20185#0"
+      },
+      {
+        "char_id": "OBIMD_M:cvxsbiqy4g",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H1486#0"
+      },
+      {
+        "char_id": "OBIMD_M:d7mczw6osp",
+        "occurrences": 3,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H15041#0"
+      },
+      {
+        "char_id": "OBIMD_M:d91rup9lkj",
+        "occurrences": 3,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H30138#1"
+      },
+      {
+        "char_id": "OBIMD_M:dgw10rc4gi",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10202#1"
+      },
+      {
+        "char_id": "OBIMD_M:dhewuxyotl",
+        "occurrences": 39,
+        "shared_slots": 5,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10059#0"
+      },
+      {
+        "char_id": "OBIMD_M:dlza5ir0k7",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H1399#0"
+      },
+      {
+        "char_id": "OBIMD_M:ecbetcendb",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H4127#0"
+      },
+      {
+        "char_id": "OBIMD_M:efgs491edx",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3172#0"
+      },
+      {
+        "char_id": "OBIMD_M:ev5rkbdabc",
+        "occurrences": 8,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H2976#0"
+      },
+      {
+        "char_id": "OBIMD_M:ewiqwj2bq8",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H17247#0",
+        "example_sentence_id": "H10635#0"
+      },
+      {
+        "char_id": "OBIMD_M:exg6lsn5w7",
+        "occurrences": 3,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H202#0"
+      },
+      {
+        "char_id": "OBIMD_M:f3i76evvjb",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H61#0"
+      },
+      {
+        "char_id": "OBIMD_M:fbmole6hwm",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3197#0"
+      },
+      {
+        "char_id": "OBIMD_M:fd2xhqwsjk",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H20259#0"
+      },
+      {
+        "char_id": "OBIMD_M:fd6c02qezd",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H15305#0"
+      },
+      {
+        "char_id": "OBIMD_M:fmdym8mxmv",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:m32ngscsu1",
+        "target_sentence_id": "H17232#0",
+        "example_sentence_id": "H32679#1"
+      },
+      {
+        "char_id": "OBIMD_M:fom5bv844r",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H15067#0"
+      },
+      {
+        "char_id": "OBIMD_M:foufn9pt88",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H3977#0"
+      },
+      {
+        "char_id": "OBIMD_M:ftf9nvfej5",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H22859#0"
+      },
+      {
+        "char_id": "OBIMD_M:ftj0qy2f7b",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H12850#0"
+      },
+      {
+        "char_id": "OBIMD_M:g7a146vwlb",
+        "occurrences": 3,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3021#0"
+      },
+      {
+        "char_id": "OBIMD_M:ggmxiphq64",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H5176#1"
+      },
+      {
+        "char_id": "OBIMD_M:ghln7uplih",
+        "occurrences": 3,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H23097#0"
+      },
+      {
+        "char_id": "OBIMD_M:gs24si06qj",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H31999#0"
+      },
+      {
+        "char_id": "OBIMD_M:gtjlzc5fyr",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H14761#1"
+      },
+      {
+        "char_id": "OBIMD_M:gwq1i0smza",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H15664#1"
+      },
+      {
+        "char_id": "OBIMD_M:h0gzv3styy",
+        "occurrences": 33,
+        "shared_slots": 5,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H22590#1"
+      },
+      {
+        "char_id": "OBIMD_M:h1yvqbcpot",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H26015#0"
+      },
+      {
+        "char_id": "OBIMD_M:h2mhpxskhk",
+        "occurrences": 70,
+        "shared_slots": 5,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H10843#0"
+      },
+      {
+        "char_id": "OBIMD_M:h44zkm9mt8",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H32230#1"
+      },
+      {
+        "char_id": "OBIMD_M:h82z1bo3i3",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H6956#0"
+      },
+      {
+        "char_id": "OBIMD_M:hftl4m18q0",
+        "occurrences": 44,
+        "shared_slots": 3,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H10416#0"
+      },
+      {
+        "char_id": "OBIMD_M:hlxb5g91kc",
+        "occurrences": 5,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10549#0"
+      },
+      {
+        "char_id": "OBIMD_M:huoz3b61jz",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H3854#0"
+      },
+      {
+        "char_id": "OBIMD_M:i1qbimwfk6",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H17099#0"
+      },
+      {
+        "char_id": "OBIMD_M:i3lktxnh52",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H32967#0"
+      },
+      {
+        "char_id": "OBIMD_M:iftkudcar6",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3143#0"
+      },
+      {
+        "char_id": "OBIMD_M:ihsuhqgmdc",
+        "occurrences": 5,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H13048#1"
+      },
+      {
+        "char_id": "OBIMD_M:ix033niy64",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H19532#0"
+      },
+      {
+        "char_id": "OBIMD_M:ixe8sbhdfm",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "HD157#6"
+      },
+      {
+        "char_id": "OBIMD_M:jbgbxt897u",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H14971#0"
+      },
+      {
+        "char_id": "OBIMD_M:jfc5ld8k0t",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:h9hoshfwwj",
+        "target_sentence_id": "H15603#0",
+        "example_sentence_id": "H15523#0"
+      },
+      {
+        "char_id": "OBIMD_M:jgofpoxdpd",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H19462#0"
+      },
+      {
+        "char_id": "OBIMD_M:ji97td3npi",
+        "occurrences": 9,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H20146#0"
+      },
+      {
+        "char_id": "OBIMD_M:jjm889wxay",
+        "occurrences": 21,
+        "shared_slots": 5,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H1265#0"
+      },
+      {
+        "char_id": "OBIMD_M:jpxofd3gmu",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:y0f5gu3q0a",
+        "next_char_id": "OBIMD_M:1rzrhj2j4j",
+        "target_sentence_id": "H17248#2",
+        "example_sentence_id": "H10164#1"
+      },
+      {
+        "char_id": "OBIMD_M:jrzjjh3g1r",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:h9hoshfwwj",
+        "target_sentence_id": "H15603#0",
+        "example_sentence_id": "H32730#3"
+      },
+      {
+        "char_id": "OBIMD_M:k2sr7n4ffj",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H33241#12"
+      },
+      {
+        "char_id": "OBIMD_M:k6l649jf98",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H7188#0"
+      },
+      {
+        "char_id": "OBIMD_M:kbac52iw6u",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H33269#1"
+      },
+      {
+        "char_id": "OBIMD_M:kkt3pdctdg",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H3809#0"
+      },
+      {
+        "char_id": "OBIMD_M:ktmu5fowob",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H32730#3"
+      },
+      {
+        "char_id": "OBIMD_M:kyjr61sdkq",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H5157#0"
+      },
+      {
+        "char_id": "OBIMD_M:kz1rfdj0ws",
+        "occurrences": 3,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H10847#0"
+      },
+      {
+        "char_id": "OBIMD_M:l7cyvm7kbt",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H315#0"
+      },
+      {
+        "char_id": "OBIMD_M:lp8x647qo2",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H7647#0"
+      },
+      {
+        "char_id": "OBIMD_M:lv32d9tz8g",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H495#0"
+      },
+      {
+        "char_id": "OBIMD_M:lv9rlaeib9",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "HD126#0"
+      },
+      {
+        "char_id": "OBIMD_M:m2rpfrft4m",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H9786#0"
+      },
+      {
+        "char_id": "OBIMD_M:m32ngscsu1",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "OBIMD_M:jjm889wxay",
+        "target_sentence_id": "H17240#0",
+        "example_sentence_id": "H32679#1"
+      },
+      {
+        "char_id": "OBIMD_M:m6szz2tcxv",
+        "occurrences": 25,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10309#2"
+      },
+      {
+        "char_id": "OBIMD_M:m74006xplh",
+        "occurrences": 3,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3035#0"
+      },
+      {
+        "char_id": "OBIMD_M:mfe79ij88l",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H17247#0",
+        "example_sentence_id": "H33043#3"
+      },
+      {
+        "char_id": "OBIMD_M:mgs4xhu5g3",
+        "occurrences": 10,
+        "shared_slots": 4,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H2951#0"
+      },
+      {
+        "char_id": "OBIMD_M:mmknbwc3qf",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H17247#0",
+        "example_sentence_id": "H9916#0"
+      },
+      {
+        "char_id": "OBIMD_M:nak4ioxpg1",
+        "occurrences": 15,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H35411#1"
+      },
+      {
+        "char_id": "OBIMD_M:nf3yu2ct27",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H5479#3"
+      },
+      {
+        "char_id": "OBIMD_M:nmwnjd5u4n",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H5699#0"
+      },
+      {
+        "char_id": "OBIMD_M:noyypvbg20",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H30347#2"
+      },
+      {
+        "char_id": "OBIMD_M:nptkahm6a5",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:nscqmvthk1",
+        "target_sentence_id": "H14476#0",
+        "example_sentence_id": "H30329#2"
+      },
+      {
+        "char_id": "OBIMD_M:nscqmvthk1",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H14489#0"
+      },
+      {
+        "char_id": "OBIMD_M:o6m37o3l7o",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H20009#1"
+      },
+      {
+        "char_id": "OBIMD_M:oe6xmwn3s6",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H17090#0"
+      },
+      {
+        "char_id": "OBIMD_M:oho66symg6",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "OBIMD_M:jjm889wxay",
+        "target_sentence_id": "H17240#0",
+        "example_sentence_id": "H1947#0"
+      },
+      {
+        "char_id": "OBIMD_M:omtx3jpdtq",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H7251#0"
+      },
+      {
+        "char_id": "OBIMD_M:p6uj3n0aze",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H21655#0"
+      },
+      {
+        "char_id": "OBIMD_M:p77d58vew4",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:sdos1cdyy4",
+        "next_char_id": "OBIMD_M:h9hoshfwwj",
+        "target_sentence_id": "H2585#0",
+        "example_sentence_id": "H14340#1"
+      },
+      {
+        "char_id": "OBIMD_M:pc30r8fiiw",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H4444#0"
+      },
+      {
+        "char_id": "OBIMD_M:phjj09b89l",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H32331#1"
+      },
+      {
+        "char_id": "OBIMD_M:ptr3rfuph8",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "OBIMD_M:jjm889wxay",
+        "target_sentence_id": "H17240#0",
+        "example_sentence_id": "H13413#0"
+      },
+      {
+        "char_id": "OBIMD_M:pzvzykmf5e",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10543#0"
+      },
+      {
+        "char_id": "OBIMD_M:q4rk3syf2x",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H5200#0"
+      },
+      {
+        "char_id": "OBIMD_M:q71z8tnnc6",
+        "occurrences": 6,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H14942#0"
+      },
+      {
+        "char_id": "OBIMD_M:qe26dg343r",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H2835#0"
+      },
+      {
+        "char_id": "OBIMD_M:qmspt85dhp",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H45#0"
+      },
+      {
+        "char_id": "OBIMD_M:qmvfvw99v9",
+        "occurrences": 40,
+        "shared_slots": 5,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H10416#0"
+      },
+      {
+        "char_id": "OBIMD_M:qtpfktwrdi",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H13570#0"
+      },
+      {
+        "char_id": "OBIMD_M:r1qimk9d4z",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "OBIMD_M:jjm889wxay",
+        "target_sentence_id": "H17240#0",
+        "example_sentence_id": "H25628#0"
+      },
+      {
+        "char_id": "OBIMD_M:rc6s5fhd2k",
+        "occurrences": 4,
+        "shared_slots": 3,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H19393#0"
+      },
+      {
+        "char_id": "OBIMD_M:rd28uz2wuy",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H30656#0"
+      },
+      {
+        "char_id": "OBIMD_M:rddtpyuik3",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H5310#0"
+      },
+      {
+        "char_id": "OBIMD_M:relqgnqija",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H6581#0"
+      },
+      {
+        "char_id": "OBIMD_M:rlx0knkq0v",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H5416#0"
+      },
+      {
+        "char_id": "OBIMD_M:s2e076ohb1",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H32683#0"
+      },
+      {
+        "char_id": "OBIMD_M:sdos1cdyy4",
+        "occurrences": 3,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H14343#0"
+      },
+      {
+        "char_id": "OBIMD_M:shksxlt8ok",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H7853#1"
+      },
+      {
+        "char_id": "OBIMD_M:sj4e2q73so",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H32725#2"
+      },
+      {
+        "char_id": "OBIMD_M:t4tioxlhov",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H10688#0"
+      },
+      {
+        "char_id": "OBIMD_M:tbecf7rhkr",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H10707#0"
+      },
+      {
+        "char_id": "OBIMD_M:tbh9vqe3ev",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H801#2"
+      },
+      {
+        "char_id": "OBIMD_M:tp2kuz956n",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H14191#0"
+      },
+      {
+        "char_id": "OBIMD_M:tvnicmgqzf",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H14289#0"
+      },
+      {
+        "char_id": "OBIMD_M:tyn2yfryvp",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:fmdym8mxmv",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H17247#0",
+        "example_sentence_id": "H17943#0"
+      },
+      {
+        "char_id": "OBIMD_M:uhz6qrd2d9",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H7821#1"
+      },
+      {
+        "char_id": "OBIMD_M:v7qghw0r67",
+        "occurrences": 5,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H15836#0"
+      },
+      {
+        "char_id": "OBIMD_M:vwahtur1cj",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H1442#0"
+      },
+      {
+        "char_id": "OBIMD_M:w4mg32kjp4",
+        "occurrences": 3,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H15438#0"
+      },
+      {
+        "char_id": "OBIMD_M:wex7jm17pb",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H20689#0"
+      },
+      {
+        "char_id": "OBIMD_M:wxoblob6nt",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H26056#0"
+      },
+      {
+        "char_id": "OBIMD_M:x4t1t00zpg",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H2895#3"
+      },
+      {
+        "char_id": "OBIMD_M:x5uz58e5p9",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H20033#0"
+      },
+      {
+        "char_id": "OBIMD_M:xbypbgiy9z",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H5199#0"
+      },
+      {
+        "char_id": "OBIMD_M:xkubtjk815",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H9597#0"
+      },
+      {
+        "char_id": "OBIMD_M:xlscyddubk",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H2877#0"
+      },
+      {
+        "char_id": "OBIMD_M:xmfpjivigx",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H4391#0"
+      },
+      {
+        "char_id": "OBIMD_M:y0f5gu3q0a",
+        "occurrences": 6,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H12654#0"
+      },
+      {
+        "char_id": "OBIMD_M:y8t8eyooox",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:0kg5dhdk4s",
+        "next_char_id": "<EOS>",
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H7089#0"
+      },
+      {
+        "char_id": "OBIMD_M:yfnx5cwgq6",
+        "occurrences": 3,
+        "shared_slots": 3,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H12650#0"
+      },
+      {
+        "char_id": "OBIMD_M:yhwcwu1uot",
+        "occurrences": 2,
+        "shared_slots": 2,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H18042#0"
+      },
+      {
+        "char_id": "OBIMD_M:ymikxh8lgo",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:s9y9vbblxa",
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H32387#0"
+      },
+      {
+        "char_id": "OBIMD_M:yrxflndwvy",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H638#1"
+      },
+      {
+        "char_id": "OBIMD_M:yuucprnzb5",
+        "occurrences": 13,
+        "shared_slots": 3,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H4271#0"
+      },
+      {
+        "char_id": "OBIMD_M:z8s6u45g2k",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "<PLACEHOLDER>",
+        "next_char_id": "OBIMD_M:0uhj5zj3ce",
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H5614#0"
+      },
+      {
+        "char_id": "OBIMD_M:zgocda0mov",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:yhwcwu1uot",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H3088#0"
+      },
+      {
+        "char_id": "OBIMD_M:zk0j4pcnzj",
+        "occurrences": 7,
+        "shared_slots": 3,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H15839#0"
+      },
+      {
+        "char_id": "OBIMD_M:znikm1880t",
+        "occurrences": 2,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:qmvfvw99v9",
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H6882#0"
+      },
+      {
+        "char_id": "OBIMD_M:zsc0qawq79",
+        "occurrences": 12,
+        "shared_slots": 4,
+        "prev_char_id": "OBIMD_M:dhewuxyotl",
+        "next_char_id": "OBIMD_M:h2mhpxskhk",
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H6388#0"
+      },
+      {
+        "char_id": "OBIMD_M:zu0urjl5fr",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H24216#0"
+      },
+      {
+        "char_id": "OBIMD_M:zxrxdzrytu",
+        "occurrences": 1,
+        "shared_slots": 1,
+        "prev_char_id": "OBIMD_M:hftl4m18q0",
+        "next_char_id": "<PLACEHOLDER>",
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H26063#0"
+      }
+    ],
+    "left": [
+      {
+        "char_id": "OBIMD_M:0kg5dhdk4s",
+        "occurrences": 1,
+        "target_sentence_id": "H14331#0",
+        "example_sentence_id": "H14331#0"
+      },
+      {
+        "char_id": "OBIMD_M:0uhj5zj3ce",
+        "occurrences": 1,
+        "target_sentence_id": "H17234#1",
+        "example_sentence_id": "H17234#1"
+      },
+      {
+        "char_id": "OBIMD_M:9ypw4dceci",
+        "occurrences": 1,
+        "target_sentence_id": "H14331#1",
+        "example_sentence_id": "H14331#1"
+      },
+      {
+        "char_id": "OBIMD_M:dhewuxyotl",
+        "occurrences": 3,
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H17007#0"
+      },
+      {
+        "char_id": "OBIMD_M:fmdym8mxmv",
+        "occurrences": 2,
+        "target_sentence_id": "H17240#0",
+        "example_sentence_id": "H17240#0"
+      },
+      {
+        "char_id": "OBIMD_M:hftl4m18q0",
+        "occurrences": 2,
+        "target_sentence_id": "H17222#0",
+        "example_sentence_id": "H17222#0"
+      },
+      {
+        "char_id": "OBIMD_M:sdos1cdyy4",
+        "occurrences": 1,
+        "target_sentence_id": "H2585#0",
+        "example_sentence_id": "H2585#0"
+      },
+      {
+        "char_id": "OBIMD_M:w4mg32kjp4",
+        "occurrences": 1,
+        "target_sentence_id": "H15600#1",
+        "example_sentence_id": "H15600#1"
+      },
+      {
+        "char_id": "OBIMD_M:y0f5gu3q0a",
+        "occurrences": 1,
+        "target_sentence_id": "H17248#2",
+        "example_sentence_id": "H17248#2"
+      },
+      {
+        "char_id": "OBIMD_M:yhwcwu1uot",
+        "occurrences": 1,
+        "target_sentence_id": "H11711#0",
+        "example_sentence_id": "H11711#0"
+      }
+    ],
+    "right": [
+      {
+        "char_id": "OBIMD_M:0uhj5zj3ce",
+        "occurrences": 1,
+        "target_sentence_id": "H17235#0",
+        "example_sentence_id": "H17235#0"
+      },
+      {
+        "char_id": "OBIMD_M:1rzrhj2j4j",
+        "occurrences": 1,
+        "target_sentence_id": "H17248#2",
+        "example_sentence_id": "H17248#2"
+      },
+      {
+        "char_id": "OBIMD_M:h2mhpxskhk",
+        "occurrences": 2,
+        "target_sentence_id": "H17007#0",
+        "example_sentence_id": "H17007#0"
+      },
+      {
+        "char_id": "OBIMD_M:h9hoshfwwj",
+        "occurrences": 4,
+        "target_sentence_id": "H14331#1",
+        "example_sentence_id": "H14331#1"
+      },
+      {
+        "char_id": "OBIMD_M:jjm889wxay",
+        "occurrences": 1,
+        "target_sentence_id": "H17240#0",
+        "example_sentence_id": "H17240#0"
+      },
+      {
+        "char_id": "OBIMD_M:m32ngscsu1",
+        "occurrences": 2,
+        "target_sentence_id": "H17232#0",
+        "example_sentence_id": "H17232#0"
+      },
+      {
+        "char_id": "OBIMD_M:nscqmvthk1",
+        "occurrences": 1,
+        "target_sentence_id": "H14476#0",
+        "example_sentence_id": "H14476#0"
+      },
+      {
+        "char_id": "OBIMD_M:qmvfvw99v9",
+        "occurrences": 1,
+        "target_sentence_id": "H17238#0",
+        "example_sentence_id": "H17238#0"
+      },
+      {
+        "char_id": "OBIMD_M:s9y9vbblxa",
+        "occurrences": 1,
+        "target_sentence_id": "H17391#1",
+        "example_sentence_id": "H17391#1"
+      }
+    ],
+    "catalog": [
+      {
+        "piece_id": "H2585",
+        "catalog_number": 2585,
+        "catalog": "《合集》2585"
+      },
+      {
+        "piece_id": "H11711",
+        "catalog_number": 11711,
+        "catalog": "《合集》11711"
+      },
+      {
+        "piece_id": "H14331",
+        "catalog_number": 14331,
+        "catalog": "《合集》14331"
+      },
+      {
+        "piece_id": "H14476",
+        "catalog_number": 14476,
+        "catalog": "《合集》14476"
+      },
+      {
+        "piece_id": "H15216",
+        "catalog_number": 15216,
+        "catalog": "《合集》15216"
+      },
+      {
+        "piece_id": "H15600",
+        "catalog_number": 15600,
+        "catalog": "《合集》15600"
+      },
+      {
+        "piece_id": "H15603",
+        "catalog_number": 15603,
+        "catalog": "《合集》15603"
+      },
+      {
+        "piece_id": "H17007",
+        "catalog_number": 17007,
+        "catalog": "《合集》17007"
+      },
+      {
+        "piece_id": "H17222",
+        "catalog_number": 17222,
+        "catalog": "《合集》17222"
+      },
+      {
+        "piece_id": "H17225",
+        "catalog_number": 17225,
+        "catalog": "《合集》17225"
+      },
+      {
+        "piece_id": "H17232",
+        "catalog_number": 17232,
+        "catalog": "《合集》17232"
+      },
+      {
+        "piece_id": "H17234",
+        "catalog_number": 17234,
+        "catalog": "《合集》17234"
+      },
+      {
+        "piece_id": "H17235",
+        "catalog_number": 17235,
+        "catalog": "《合集》17235"
+      },
+      {
+        "piece_id": "H17237",
+        "catalog_number": 17237,
+        "catalog": "《合集》17237"
+      },
+      {
+        "piece_id": "H17238",
+        "catalog_number": 17238,
+        "catalog": "《合集》17238"
+      },
+      {
+        "piece_id": "H17240",
+        "catalog_number": 17240,
+        "catalog": "《合集》17240"
+      },
+      {
+        "piece_id": "H17247",
+        "catalog_number": 17247,
+        "catalog": "《合集》17247"
+      },
+      {
+        "piece_id": "H17248",
+        "catalog_number": 17248,
+        "catalog": "《合集》17248"
+      },
+      {
+        "piece_id": "H17391",
+        "catalog_number": 17391,
+        "catalog": "《合集》17391"
+      }
+    ],
+    "verification_links": {
+      "复旦四方会同": "https://fdgwz.org.cn/ZhuLuLab/Home",
+      "殷契文渊": "http://jgw.aynu.edu.cn/",
+      "中研院小学堂": "https://xiaoxue.iis.sinica.edu.tw/jiaguwen/"
+    },
+    "verification_note": "著录号按上游片号前缀推断。原拓片请回权威平台核验。"
+  },
+  "review": {
+    "statement": "本卡片仅汇总公开可复现的结构化证据，不含任何释读结论；学术判断、考释结论与对应署名归审阅学者，本项目仅署数据与工具支持；建议先记录是否已知该字既有学界定论，再保留全部反例与分歧",
+    "fields": {
+      "审阅学者与署名": "",
+      "审阅日期": "",
+      "是否已知既有学界定论": "",
+      "独立观察及依据": "",
+      "反例与对应句号或字位号": "",
+      "分歧及各方署名": "",
+      "待核问题": ""
+    }
+  }
+}

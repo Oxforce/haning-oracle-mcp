@@ -1,0 +1,11 @@
+{
+  "title": "Haning Oracle Archive & MCP (haning-oracle-mcp): Open Oracle Bone Inscription Corpus Tooling & Read-Only MCP",
+  "upload_type": "software",
+  "license": "Apache-2.0",
+  "creators": [
+    {
+      "name": "Haning"
+    }
+  ],
+  "notes": "Vision: Exploring ancient civilizations with AI — understanding where we came from to illuminate what lies ahead. Software code in this archive is licensed under Apache-2.0. The companion clean SQLite corpus and OBIMD/SEOBI/Shuowen data files are deposited separately under CC BY 4.0 / Apache-2.0; see DATA_LICENSE.md."
+}

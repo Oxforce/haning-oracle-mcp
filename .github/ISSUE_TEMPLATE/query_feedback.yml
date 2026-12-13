@@ -1,0 +1,36 @@
+name: 试用查证反馈
+description: 反馈一次具体查证的结果
+title: "[试用查证反馈] "
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 研究问题
+    validations:
+      required: true
+  - type: dropdown
+    id: entry
+    attributes:
+      label: 使用入口
+      options:
+        - Web
+        - MCP
+        - Web 与 MCP
+    validations:
+      required: true
+  - type: dropdown
+    id: located
+    attributes:
+      label: 是否定位到可引用结果
+      options:
+        - 已定位
+        - 部分定位
+        - 未定位
+    validations:
+      required: true
+  - type: textarea
+    id: obstacle
+    attributes:
+      label: 卡住位置或完成查证的步骤
+    validations:
+      required: true
