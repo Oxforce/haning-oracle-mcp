@@ -1,0 +1,41 @@
+HANING 甲骨文资料库 · Haning Oracle Archive & MCP
+v0.1.0 · build 9fa1685fea68 · https://github.com/Oxforce/haning-oracle-mcp
+
+源码 / Source code
+Copyright 2026 Haning. Apache-2.0 (LICENSE).
+
+上游数据 / Upstream data
+
+OBIMD — Oracle Bone Inscriptions Multi-modal Dataset (CC BY 4.0)
+Li Bang (李邦), Luo Donghao, Liang Yujie et al. · KLOBIP
+https://huggingface.co/datasets/KLOBIP/OBIMD
+https://arxiv.org/abs/2407.03900
+Selected character records, coordinates and standard glyphs. Piece
+layouts were reconstructed from these data.
+
+SEOBI v1.0.0 — CAI, JIAZE (CC BY 4.0)
+Copyright (c) 2026 SEOBI contributors
+https://doi.org/10.5281/zenodo.19382489
+Transcriptions, period groups, themes and entities aligned by sentence.
+
+《說文解字檢索數據》 / Shuowen Jiezi Retrieval Data (Apache-2.0)
+Copyright [2019] [Shuowen.org]
+https://github.com/shuowenjiezi/shuowen
+Shuowen.org and the repository maintainers supplied the original entries.
+This project indexed the entries, components and variants.
+
+本项目加工的数据（平行辞例、证据卡、基准切分）以 CC BY 4.0 发布。
+Haning releases the project's parallel clauses, evidence cards and benchmark
+splits under CC BY 4.0. Credit the relevant upstream authors and this
+project, include the licence link and indicate changes. See DATA_LICENSE.md.
+https://creativecommons.org/licenses/by/4.0/
+Full texts in site/licenses/CC-BY-4.0.txt and site/licenses/Apache-2.0.txt.
+
+致谢不代表上游作者或机构认可、参与或背书本项目。
+Acknowledgement does not imply endorsement by, or affiliation with, the
+authors or institutions named above.
+
+权利异议与撤下 / Rights Concerns & Takedown
+致信 f@haning.me。维护者 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
+
+Email f@haning.me. The maintainer will reply within 48 hours and, once the concern is verified, remove the material from the website, remote MCP, release assets and future versions under the project's control. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.

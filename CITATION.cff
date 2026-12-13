@@ -27,10 +27,31 @@ references:
       - family-names: "Liang"
         given-names: "Yujie"
     url: "https://huggingface.co/datasets/KLOBIP/OBIMD"
+    license: CC-BY-4.0
+  - type: article
+    title: "Oracle Bone Inscriptions Multi-modal Dataset"
+    authors:
+      - family-names: "Li"
+        given-names: "Bang"
+      - family-names: "Luo"
+        given-names: "Donghao"
+      - family-names: "Liang"
+        given-names: "Yujie"
+    year: 2024
+    doi: "10.48550/arXiv.2407.03900"
+    url: "https://arxiv.org/abs/2407.03900"
   - type: data
     title: "SEOBI v1.0.0"
     authors:
       - family-names: "CAI"
         given-names: "JIAZE"
     doi: "10.5281/zenodo.19382489"
+    license: CC-BY-4.0
+  - type: data
+    title: "說文解字檢索數據 (Shuowen Jiezi Retrieval Data)"
+    authors:
+      - name: "Shuowen.org"
+      - name: "shuowenjiezi/shuowen maintainers"
+    repository-code: "https://github.com/shuowenjiezi/shuowen"
+    license: Apache-2.0
 # 正式存档取得本项目 DOI 后，在此添加顶层 doi 字段。
