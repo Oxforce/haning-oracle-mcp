@@ -1,5 +1,7 @@
 # 数据许可与加工记录 / Data licences and modifications
 
+维护者 / Maintainers · Haning, Zoe, Mercury
+
 代码采用 Apache-2.0。数据库按来源分别授权，引用时请为实际使用的来源署名。Zenodo 拟分别存档软件源码（Apache-2.0）与数据库附件（CC BY 4.0：OBIMD、SEOBI 与本项目加工部分；Apache-2.0：《说文》部分）。
 
 The source code uses Apache-2.0. The database combines CC BY 4.0 (OBIMD, SEOBI, and project-processed derivatives) and Apache-2.0 (Shuowen). Credit the sources you use. Separate Zenodo deposits are planned for the software and database.
@@ -42,12 +44,12 @@ The [Shuowen data](https://github.com/shuowenjiezi/shuowen) and indexes use Apac
 
 本项目加工的数据（平行辞例、证据卡、基准切分）以 CC BY 4.0 发布。证据卡按句号和字位号汇总公开转写、标注及标准图索引。公开切分只列公开主字头及其标准子码。请同时署名所用上游来源与本项目，附许可链接并注明改动。
 
-Haning releases the project's parallel clauses, evidence cards and benchmark splits under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The cards group transcriptions, annotations and glyph references by sentence and position. Splits list public character entries and their standard sub-codes. Credit the relevant upstream authors and this project, link the licence and indicate changes.
+The project releases its parallel clauses, evidence cards and benchmark splits under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The cards group transcriptions, annotations and glyph references by sentence and position. Splits list public character entries and their standard sub-codes. Credit the relevant upstream authors and this project, link the licence and indicate changes.
 
 引用版本 / Cite as · Haning, *Haning Oracle Archive & MCP*, v0.1.0, build `9fa1685fea68`.
 
 ## 权利异议与撤下 / Rights Concerns & Takedown
 
-致信 `f@haning.me`。维护者 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
+请致信 `f@haning.me`。Haning 代表维护团队在 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
 
-Email `f@haning.me`. The maintainer will reply within 48 hours and, once the concern is verified, remove the material from the website, remote MCP, release assets and future versions under the project's control. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.
+Email `f@haning.me`. Haning will reply on behalf of the maintenance team within 48 hours. Once the concern is verified, the team will remove the material from the website, remote MCP, release assets and future versions under the project's control. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.

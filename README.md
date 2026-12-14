@@ -13,7 +13,7 @@ An open, traceable corpus of Late Shang oracle-bone inscriptions with 10,077 pie
 | 免安装远程 MCP · Remote MCP (read-only) | `https://oracle.haning.me/mcp` |
 | 离线数据库 · Offline DB | [Release `v0.1.0`](https://github.com/Oxforce/haning-oracle-mcp/releases/tag/v0.1.0) · `obi_public_clean.sqlite` · 59.54 MiB · build `9fa1685fea68` |
 | 公开基准 · Benchmark | [561 heads / 1,237 sub-codes](https://github.com/Oxforce/haning-oracle-mcp/blob/main/benchmarks/route1_public_splits.json) · [M3b 负结果 / Negative result](https://github.com/Oxforce/haning-oracle-mcp/blob/main/benchmarks/BENCHMARK_AND_M3B_REPORT.md) |
-| 维护 · Maintainer | [Haning](https://haning.me/) · 个人非营利项目 / personal non-profit project |
+| 维护者 · Maintainers | [Haning](https://haning.me/), Zoe, Mercury · 非营利公益项目 / non-profit public-interest project |
 
 > 本库不发布未识字的释读结论，不分发拓片原图和整片摹本。“已释 / 未释”均转述上游平台标注，不代表学界定论。
 >
@@ -31,9 +31,11 @@ We check rights source by source. Piece IDs indicate 9,913 *Heji* and 164 *Huado
 
 Oracle-bone inscriptions are the earliest systematic record of Chinese writing. This archive organises openly licensed data so researchers can verify each record and AI assistants can cite it. AI retrieves and organises evidence here. Scholars judge what that evidence means.
 
-本项目由 Haning 个人发起、业余维护，不收费、不投放广告。“非营利”说的是维护方式，不额外限制下文的许可：代码和数据可以按各自许可被任何人使用，包括商业用途，前提是遵守署名等条款。
+本项目由 Haning、Zoe、Mercury 共同维护。发起人 Haning 负责终审，担任统一对外联系与版权撤下窗口（`f@haning.me`）。三人利用业余时间维护，不收费、不投放广告。“非营利”说的是维护方式，不额外限制下文的许可。任何人都可以按各自许可使用代码和数据，包括商业用途，前提是遵守署名等条款。
 
-Haning started this personal project and maintains it as a volunteer, with no fees or ads. “Non-profit” describes how the project is run and adds no restrictions to the licences below. Anyone may reuse the code and data, including commercially, subject to the attribution requirements and other terms of each applicable licence.
+Maintained by Haning, Zoe, and Mercury · Non-profit public-interest project
+
+Haning founded the project, handles final review and serves as the contact for enquiries and takedown requests (`f@haning.me`). The three volunteers charge no fees and run no ads. “Non-profit” describes how the project is run and adds no restrictions to the licences below. Anyone may reuse the code and data, including commercially, subject to the attribution requirements and other terms of each applicable licence.
 
 ## 方式一 · 免安装直连远程只读 MCP / Option 1 · Remote read-only MCP
 
@@ -161,9 +163,9 @@ We thank the scholars and open-source maintainers who made this archive possible
 - **著录与前辈学者 / Catalogues and scholarship** — 片号体系沿用《甲骨文合集》（郭沫若主编，胡厚宣总编辑）和《殷墟花园庄东地甲骨》（中国社会科学院考古研究所编著）。感谢几代学者在著录、考释和数字化上的长期积累。<br>
   Piece numbers follow *Jiaguwen Heji* (Guo Moruo and Hu Houxuan) and *Yinxu Huayuanzhuang Dongdi Jiagu* (Institute of Archaeology, Chinese Academy of Social Sciences). We owe this record to generations of work in cataloguing, interpretation and digitisation.
 
-> 致谢不代表上述作者或机构认可、参与或背书本项目；本库中的错误由维护者负责，欢迎通过勘误表单指出。
+> 致谢不代表上述作者或机构认可、参与或背书本项目。本库中的错误由维护团队负责，欢迎通过勘误表单指出。
 >
-> Acknowledgement does not imply endorsement by, or affiliation with, any of the above. Errors in this archive are the maintainer's responsibility; please report them via the errata form.
+> Acknowledgement does not imply endorsement by, or affiliation with, any of the above. The maintainers take responsibility for errors in this archive. Please report them via the errata form.
 
 ## 许可与边界 / Licensing & Boundaries
 
@@ -190,8 +192,8 @@ Tools relay OBIMD's labels with `is_scholarly_consensus: false`. Parallel clause
 
 ### 权利异议与撤下 / Rights Concerns & Takedown
 
-致信 `f@haning.me`。维护者 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
+请致信 `f@haning.me`。Haning 代表维护团队在 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
 
-Email `f@haning.me`. The maintainer will reply within 48 hours and, once the concern is verified, remove the material from the website, remote MCP, release assets and future versions under the project's control. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.
+Email `f@haning.me`. Haning will reply on behalf of the maintenance team within 48 hours. Once the concern is verified, the team will remove the material from the website, remote MCP, release assets and future versions under the project's control. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.
 
 [数据勘误表单 / Errata form](https://github.com/Oxforce/haning-oracle-mcp/issues/new?template=errata_report.yml) · [试用查证反馈 / Query feedback](https://github.com/Oxforce/haning-oracle-mcp/issues/new?template=query_feedback.yml) · [安全问题 / Security](https://github.com/Oxforce/haning-oracle-mcp/blob/main/SECURITY.md)
