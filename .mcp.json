@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "haning-oracle-mcp": {
+      "type": "http",
+      "url": "https://oracle.haning.me/mcp"
+    }
+  }
+}
