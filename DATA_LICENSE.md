@@ -2,9 +2,9 @@
 
 维护者 / Maintainers · Haning, Zoe, Mercury
 
-代码采用 Apache-2.0。数据库按来源分别授权，引用时请为实际使用的来源署名。Zenodo 拟分别存档软件源码（Apache-2.0）与数据库附件（CC BY 4.0：OBIMD、SEOBI 与本项目加工部分；Apache-2.0：《说文》部分）。
+代码采用 Apache-2.0。数据库按来源分别授权，引用时请为实际使用的来源署名。软件源码（Apache-2.0）与数据库附件（CC BY 4.0：OBIMD、SEOBI 与本项目加工部分；Apache-2.0：《说文》部分）已于 Zenodo 分别永久存档：软件源码 [SW-001 · doi:10.5281/zenodo.25680534](https://doi.org/10.5281/zenodo.25680534)，开放清洁数据库 [DATA-001 · doi:10.5281/zenodo.25680561](https://doi.org/10.5281/zenodo.25680561)。
 
-The source code uses Apache-2.0. The database combines CC BY 4.0 (OBIMD, SEOBI, and project-processed derivatives) and Apache-2.0 (Shuowen). Credit the sources you use. Separate Zenodo deposits are planned for the software and database.
+The source code uses Apache-2.0. The database combines CC BY 4.0 (OBIMD, SEOBI, and project-processed derivatives) and Apache-2.0 (Shuowen). Credit the sources you use. Separate permanent Zenodo records are published for the software ([SW-001 · doi:10.5281/zenodo.25680534](https://doi.org/10.5281/zenodo.25680534)) and the database ([DATA-001 · doi:10.5281/zenodo.25680561](https://doi.org/10.5281/zenodo.25680561)).
 
 许可全文 / Full texts · [CC BY 4.0](site/licenses/CC-BY-4.0.txt) · [Apache-2.0](site/licenses/Apache-2.0.txt) · [NOTICE](NOTICE)
 
@@ -46,7 +46,7 @@ The [Shuowen data](https://github.com/shuowenjiezi/shuowen) and indexes use Apac
 
 The project releases its parallel clauses, evidence cards and benchmark splits under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The cards group transcriptions, annotations and glyph references by sentence and position. Splits list public character entries and their standard sub-codes. Credit the relevant upstream authors and this project, link the licence and indicate changes.
 
-引用版本 / Cite as · Haning, *Haning Oracle Archive & MCP*, v0.1.0, build `9fa1685fea68`.
+引用版本 / Cite as · Haning, *Haning Oracle Archive & MCP*, v0.1.0, build `9fa1685fea68`, Software DOI `10.5281/zenodo.25680534`, Dataset DOI `10.5281/zenodo.25680561`.
 
 ## 权利异议与撤下 / Rights Concerns & Takedown
 

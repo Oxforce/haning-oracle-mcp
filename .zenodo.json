@@ -1,11 +1,49 @@
 {
-  "title": "Haning Oracle Archive & MCP (haning-oracle-mcp): Open Oracle Bone Inscription Corpus Tooling & Read-Only MCP",
-  "upload_type": "software",
-  "license": "Apache-2.0",
+  "title": "HANING Oracle Archive & Standard-Library Read-Only MCP Server (haning-oracle-mcp)",
   "creators": [
     {
-      "name": "Haning"
+      "name": "Haning",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0008-6783-7311"
     }
   ],
-  "notes": "Exploring ancient civilizations with AI — understanding where we came from to illuminate what lies ahead. The source code is licensed under Apache-2.0. A separate deposit is planned for the SQLite database under CC BY 4.0 (OBIMD, SEOBI, and project-processed derivatives) and Apache-2.0 (Shuowen). See DATA_LICENSE.md for attribution and modifications."
+  "description": "Pure Python standard-library read-only Model Context Protocol (MCP) server, clean-layer verification tests, and static offline viewer source code for the HANING Oracle-Bone Inscription Archive (Apache-2.0 source package; excludes CC BY 4.0 corpus data and glyph images).",
+  "contributors": [
+    {
+      "name": "Zoe",
+      "type": "ProjectMember"
+    },
+    {
+      "name": "Mercury",
+      "type": "ProjectMember"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Oxforce/haning-oracle-mcp",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://oracle.haning.me/",
+      "relation": "isSupplementedBy",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.5281/zenodo.25680561",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.25680581",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-report"
+    }
+  ],
+  "version": "0.1.0",
+  "publication_date": "2026-12-27",
+  "doi": "10.5281/zenodo.25680534",
+  "license": "Apache-2.0",
+  "upload_type": "software",
+  "language": "zho"
 }
