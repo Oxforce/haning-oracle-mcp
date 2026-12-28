@@ -36,11 +36,11 @@ We check rights source by source. Piece IDs indicate 9,913 *Heji* and 164 *Huado
 
 Oracle-bone inscriptions are the earliest systematic record of Chinese writing. This archive organises openly licensed data so researchers can verify each record and AI assistants can cite it. AI retrieves and organises evidence here. Scholars judge what that evidence means.
 
-本项目由 Haning、Zoe、Mercury 共同维护。发起人 Haning 负责终审，担任统一对外联系与版权撤下窗口（`f@haning.me`）。三人利用业余时间维护，不收费、不投放广告。“非营利”说的是维护方式，不额外限制下文的许可。任何人都可以按各自许可使用代码和数据，包括商业用途，前提是遵守署名等条款。
+本项目由 Haning、Zoe、Mercury 共同维护。发起人 Haning 负责终审，担任统一对外联系与版权撤下窗口（`f@haning.me`）。三人利用业余时间维护，不收费、不投放广告。“非营利”说的是维护方式，不额外限制下文的许可。任何人都可以按各自许可使用代码和数据，包括商业用途，前提是遵守署名等条款（注意：OBIMD 在 Hugging Face 标示 CC BY 4.0，但其同期 GitHub README 另有仅限学术用途的说明；涉及商业复用前请先核对 [DATA_LICENSE.md](https://github.com/Oxforce/haning-oracle-mcp/blob/main/DATA_LICENSE.md)）。
 
 Maintained by Haning, Zoe, and Mercury · Non-profit public-interest project
 
-Haning founded the project, handles final review and serves as the contact for enquiries and takedown requests (`f@haning.me`). The three volunteers charge no fees and run no ads. “Non-profit” describes how the project is run and adds no restrictions to the licences below. Anyone may reuse the code and data, including commercially, subject to the attribution requirements and other terms of each applicable licence.
+Haning founded the project, handles final review and serves as the contact for enquiries and takedown requests (`f@haning.me`). The three volunteers charge no fees and run no ads. “Non-profit” describes how the project is run and adds no restrictions to the licences below. Anyone may reuse the code and data, including commercially, subject to the attribution requirements and other terms of each applicable licence (note: OBIMD is marked CC BY 4.0 on Hugging Face while its GitHub README specifies academic use only; review [DATA_LICENSE.md](https://github.com/Oxforce/haning-oracle-mcp/blob/main/DATA_LICENSE.md) before commercial reuse).
 
 ## 方式一 · 免安装直连远程只读 MCP / Option 1 · Remote read-only MCP
 
@@ -78,9 +78,9 @@ claude mcp add --transport http haning-oracle-mcp https://oracle.haning.me/mcp
 
 In the Connectors settings (under Customize in some versions), select **Add custom connector** and enter `https://oracle.haning.me/mcp`. Team accounts may need an administrator to enable it first.
 
-远程服务只查询公开数据。每个 IP 每分钟限 30 次，每日限 500 次，北京时间零点重置。批量研究请使用下方离线方式。
+远程服务只查询公开数据。每个 IP 每分钟限 30 次、每日限 500 次且语料读行限 40 万行，全站 MCP 每日语料读行限 200 万行，北京时间零点重置。批量研究请使用下方离线方式。
 
-The remote service queries only public data. Each IP is limited to 30 requests per minute and 500 per day, resetting at midnight Beijing time. Use the offline setup below for bulk research.
+The remote service queries only public data. Each IP is limited to 30 requests per minute, 500 requests per day, and 400,000 corpus rows read per day (2,000,000 rows/day globally across MCP), resetting at midnight Beijing time. Use the offline setup below for bulk research.
 
 ---
 
@@ -160,7 +160,7 @@ This project maintains separate permanent archives on CERN Zenodo by licence bou
 | 技术报告与复核包 / Report & Review Bundle (`PUB-001`) | `v1.0.0` | CC BY 4.0 | [10.5281/zenodo.25680581](https://doi.org/10.5281/zenodo.25680581) | [10.5281/zenodo.25680580](https://doi.org/10.5281/zenodo.25680580) |
 | 事前哈希承诺时间锁 / T0 Hash Lock (OSF) | `T0` | CC BY 4.0 | [10.17605/OSF.IO/EP7FG](https://doi.org/10.17605/OSF.IO/EP7FG) | — |
 
-引用软件或数据请注明版本与构建号（`v0.1.0`, build `9fa1685fea68`），并按 [DATA_LICENSE.md](https://github.com/Oxforce/haning-oracle-mcp/blob/main/DATA_LICENSE.md) 署名上游来源；引用方法、协议与评测结果请优先引用技术报告 `PUB-001`（亦可点击仓库右侧 **Cite this repository** 获取 `CITATION.cff`）：
+引用软件或数据请注明版本与构建号（`v0.1.0`, build `9fa1685fea68`；GitHub Release `v0.1.0` 发布于 `2026-12-13`，Zenodo 永久归档与 `CITATION.cff` `date-released` 记为 DataCite DOI 签发日 `2026-12-27`），并按 [DATA_LICENSE.md](https://github.com/Oxforce/haning-oracle-mcp/blob/main/DATA_LICENSE.md) 署名上游来源；引用方法、协议与评测结果请优先引用技术报告 `PUB-001`（亦可点击仓库右侧 **Cite this repository** 获取 `CITATION.cff`）：
 
 **GB/T 7714-2015**
 
@@ -229,8 +229,8 @@ Tools relay OBIMD's labels with `is_scholarly_consensus: false`. Parallel clause
 
 ### 权利异议与撤下 / Rights Concerns & Takedown
 
-请致信 `f@haning.me`。Haning 代表维护团队在 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
+请致信 `f@haning.me`。Haning 代表维护团队在 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。Zenodo 永久归档不可静默删档；核实后将依开放科学规范发布更正新版本或在原记录提交公开撤回/限制说明。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
 
-Email `f@haning.me`. Haning will reply on behalf of the maintenance team within 48 hours. Once the concern is verified, the team will remove the material from the website, remote MCP, release assets and future versions under the project's control. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.
+Email `f@haning.me`. Haning will reply on behalf of the maintenance team within 48 hours. Once the concern is verified, the team will remove the material from the website, remote MCP, release assets and future versions under the project's control. Permanent Zenodo records cannot be silently deleted; once verified, we will publish a corrected version or request a public withdrawal/restriction notice on Zenodo. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.
 
 [数据勘误表单 / Errata form](https://github.com/Oxforce/haning-oracle-mcp/issues/new?template=errata_report.yml) · [试用查证反馈 / Query feedback](https://github.com/Oxforce/haning-oracle-mcp/issues/new?template=query_feedback.yml) · [安全问题 / Security](https://github.com/Oxforce/haning-oracle-mcp/blob/main/SECURITY.md)

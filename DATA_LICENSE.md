@@ -14,11 +14,11 @@ Li Bang、Luo Donghao、Liang Yujie 等，Oracle Bone Inscriptions Multi-modal D
 
 上游版本 / Upstream version · `4820d2f11a8f45f3347591fdcd5f6466706b0dce`
 
-本项目依据 Hugging Face [KLOBIP/OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD) 所标的 CC BY 4.0 取用（取数日期 2026-11-28，上游 `LICENSE` 存档 SHA-256 `e576994f883eb8533005f1547f8805cb66e778784b2f05402b097c4a3bcc7312`）。同期上游 GitHub README 另有仅限学术用途的说明。已拟好双语致函草稿待发出，尚未收到回复。
+本项目依据 Hugging Face [KLOBIP/OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD) 所标的 CC BY 4.0 取用（取数日期 2026-11-28，上游 `LICENSE` 存档 SHA-256 `e576994f883eb8533005f1547f8805cb66e778784b2f05402b097c4a3bcc7312`）。同期上游 GitHub README 另有仅限学术用途的说明。双语致函目前暂缓发出，待首批公开勘误核实后附正式 DOI 一并致函上游作者。
 
 每个子字仅保留补充目录中一张代表性标准子字图，整理字序、坐标与参考转写，计算平行辞例并保留差异字位。不分发拓片原图和整片摹本。权利异议按下文统一流程处理。
 
-Li Bang, Luo Donghao, Liang Yujie et al. · [OBIMD paper](https://arxiv.org/abs/2407.03900). We rely on the CC BY 4.0 designation in the Hugging Face snapshot obtained on 2026-11-28. The upstream GitHub README specified academic use only. A bilingual enquiry has been drafted but has yet to be sent. We selected one standard image per sub-character, organised reading order, coordinates and reference transcriptions, and recorded differing positions in parallel clauses. We distribute no original plate scans or whole-piece hand-copies.
+Li Bang, Luo Donghao, Liang Yujie et al. · [OBIMD paper](https://arxiv.org/abs/2407.03900). We rely on the CC BY 4.0 designation in the Hugging Face snapshot obtained on 2026-11-28. The upstream GitHub README specified academic use only. A bilingual enquiry is currently deferred so it can be sent together with our first verified errata batch and issued DOIs. We selected one standard image per sub-character, organised reading order, coordinates and reference transcriptions, and recorded differing positions in parallel clauses. We distribute no original plate scans or whole-piece hand-copies.
 
 ## SEOBI · CC-BY-4.0
 
@@ -50,6 +50,6 @@ The project releases its parallel clauses, evidence cards and benchmark splits u
 
 ## 权利异议与撤下 / Rights Concerns & Takedown
 
-请致信 `f@haning.me`。Haning 代表维护团队在 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
+请致信 `f@haning.me`。Haning 代表维护团队在 48 小时内回复，核实后下线本项目控制范围内的相关内容（站点、远程 MCP、Release 附件及后续版本）。Zenodo 永久归档不可静默删档；核实后将依开放科学规范发布更正新版本或在原记录提交公开撤回/限制说明。已被他人 fork、下载或由第三方存档的副本，本项目无法收回。请不要在公开 Issue 中上传第三方扫描图或拓片。
 
-Email `f@haning.me`. Haning will reply on behalf of the maintenance team within 48 hours. Once the concern is verified, the team will remove the material from the website, remote MCP, release assets and future versions under the project's control. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.
+Email `f@haning.me`. Haning will reply on behalf of the maintenance team within 48 hours. Once the concern is verified, the team will remove the material from the website, remote MCP, release assets and future versions under the project's control. Permanent Zenodo records cannot be silently deleted; once verified, we will publish a corrected version or request a public withdrawal/restriction notice on Zenodo. The project cannot recall copies already forked, downloaded or archived by third parties. Please keep third-party scans, including original plate scans, out of public issues.
