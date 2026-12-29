@@ -2,8 +2,9 @@
 
 [![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.25680534-007ec6.svg)](https://doi.org/10.5281/zenodo.25680534)
 [![Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.5281%2Fzenodo.25680561-007ec6.svg)](https://doi.org/10.5281/zenodo.25680561)
-[![Report DOI](https://img.shields.io/badge/Report_DOI-10.5281%2Fzenodo.25680581-007ec6.svg)](https://doi.org/10.5281/zenodo.25680581)
+[![Report DOI](https://img.shields.io/badge/Report_DOI-10.5281%2Fzenodo.25741105-007ec6.svg)](https://doi.org/10.5281/zenodo.25741105)
 [![OSF T0 Lock](https://img.shields.io/badge/OSF_T0-10.17605%2FOSF.IO%2FEP7FG-337ab7.svg)](https://doi.org/10.17605/OSF.IO/EP7FG)
+[![OSF A3 Pre-Reg](https://img.shields.io/badge/OSF_A3-10.17605%2FOSF.IO%2FFB7YX-337ab7.svg)](https://doi.org/10.17605/OSF.IO/FB7YX)
 
 **用 AI 探索古老文明——知来处，方见未来。**<br>
 *Exploring ancient civilizations with AI — understanding where we came from to illuminate what lies ahead.*
@@ -14,7 +15,7 @@ An open, traceable corpus of Late Shang oracle-bone inscriptions with 10,077 pie
 
 | 入口 · Access | 详情 · Details |
 |---|---|
-| 在线检索 · Web | <https://oracle.haning.me/> |
+| 在线检索 · Web | <https://oracle.haning.me/> · [开放校读与核对清单 / Open Review Notes](https://oracle.haning.me/notes) |
 | 免安装远程 MCP · Remote MCP (read-only) | `https://oracle.haning.me/mcp` |
 | 离线数据库 · Offline DB | [Release `v0.1.0`](https://github.com/Oxforce/haning-oracle-mcp/releases/tag/v0.1.0) · `obi_public_clean.sqlite` · 59.54 MiB · build `9fa1685fea68` |
 | 公开基准 · Benchmark | [561 heads / 1,237 sub-codes](https://github.com/Oxforce/haning-oracle-mcp/blob/main/benchmarks/route1_public_splits.json) · [M3b 负结果 / Negative result](https://github.com/Oxforce/haning-oracle-mcp/blob/main/benchmarks/BENCHMARK_AND_M3B_REPORT.md) |
@@ -157,15 +158,16 @@ This project maintains separate permanent archives on CERN Zenodo by licence bou
 |---|---|---|---|---|
 | 开源软件与只读 MCP / Software (`SW-001`) | `v0.1.0` | Apache-2.0 | [10.5281/zenodo.25680534](https://doi.org/10.5281/zenodo.25680534) | [10.5281/zenodo.25680533](https://doi.org/10.5281/zenodo.25680533) |
 | 开放清洁数据库 / Clean Corpus (`DATA-001`) | `v0.1.0` | CC BY 4.0 / Apache-2.0 | [10.5281/zenodo.25680561](https://doi.org/10.5281/zenodo.25680561) | [10.5281/zenodo.25680560](https://doi.org/10.5281/zenodo.25680560) |
-| 技术报告与复核包 / Report & Review Bundle (`PUB-001`) | `v1.0.0` | CC BY 4.0 | [10.5281/zenodo.25680581](https://doi.org/10.5281/zenodo.25680581) | [10.5281/zenodo.25680580](https://doi.org/10.5281/zenodo.25680580) |
+| 技术报告与双复核包 / Report & Review Bundles (`PUB-001`) | `v1.1.0` | CC BY 4.0 | [10.5281/zenodo.25741105](https://doi.org/10.5281/zenodo.25741105)（初版 `v1.0.0`: [25680581](https://doi.org/10.5281/zenodo.25680581)） | [10.5281/zenodo.25680580](https://doi.org/10.5281/zenodo.25680580) |
 | 事前哈希承诺时间锁 / T0 Hash Lock (OSF) | `T0` | CC BY 4.0 | [10.17605/OSF.IO/EP7FG](https://doi.org/10.17605/OSF.IO/EP7FG) | — |
+| 独立开世界对照预注册 / A3 Open-World Pre-Reg (OSF) | `A3-v1` | CC BY 4.0 | [10.17605/OSF.IO/FB7YX](https://doi.org/10.17605/OSF.IO/FB7YX) | — |
 
-引用软件或数据请注明版本与构建号（`v0.1.0`, build `9fa1685fea68`；GitHub Release `v0.1.0` 发布于 `2026-12-13`，Zenodo 永久归档与 `CITATION.cff` `date-released` 记为 DataCite DOI 签发日 `2026-12-27`），并按 [DATA_LICENSE.md](https://github.com/Oxforce/haning-oracle-mcp/blob/main/DATA_LICENSE.md) 署名上游来源；引用方法、协议与评测结果请优先引用技术报告 `PUB-001`（亦可点击仓库右侧 **Cite this repository** 获取 `CITATION.cff`）：
+引用软件或数据请注明版本与构建号（`v0.1.0`, build `9fa1685fea68`；GitHub Release `v0.1.0` 发布于 `2026-12-13`，Zenodo 永久归档与 `CITATION.cff` `date-released` 记为 DataCite DOI 签发日 `2026-12-27`），并按 [DATA_LICENSE.md](https://github.com/Oxforce/haning-oracle-mcp/blob/main/DATA_LICENSE.md) 署名上游来源；引用方法、协议与评测结果请优先引用最新技术报告 `PUB-001 v1.1.0`（亦可点击仓库右侧 **Cite this repository** 获取 `CITATION.cff`）：
 
 **GB/T 7714-2015**
 
 ```text
-Haning. 开放甲骨文辞例库与大模型辅助证据审查的含先验探针评测：数据、协议与负结果（技术报告 v1）[R/OL]. Version 1.0.0. Zenodo, 2026-12-27[2026-12-27]. https://doi.org/10.5281/zenodo.25680581.
+Haning. 开放甲骨文辞例库与大模型辅助证据审查的含先验探针评测：数据、协议、预注册开世界对照与负结果（技术报告 v1.1）[R/OL]. Version 1.1.0. Zenodo, 2026-12-29[2026-12-29]. https://doi.org/10.5281/zenodo.25741105.
 ```
 
 **BibTeX**
@@ -173,14 +175,14 @@ Haning. 开放甲骨文辞例库与大模型辅助证据审查的含先验探针
 ```bibtex
 @techreport{haning2026oracle_pub001,
   author = {Haning},
-  title = {{An Open Oracle-Bone Inscription Corpus and a Leakage-Aware Evaluation of LLM-Assisted Evidence Review: Data, Protocol, and Negative Results (Technical Report v1)}},
+  title = {{An Open Oracle-Bone Inscription Corpus and a Leakage-Aware Evaluation of LLM-Assisted Evidence Review: Data, Protocol, Pre-Registered Open-World Control, and Negative Results (Technical Report v1.1)}},
   institution = {Independent Researcher},
-  number = {PUB-001 v1.0.0},
+  number = {PUB-001 v1.1.0},
   year = {2026},
   publisher = {Zenodo},
-  version = {1.0.0},
-  doi = {10.5281/zenodo.25680581},
-  url = {https://doi.org/10.5281/zenodo.25680581},
+  version = {1.1.0},
+  doi = {10.5281/zenodo.25741105},
+  url = {https://doi.org/10.5281/zenodo.25741105},
   month = {12}
 }
 ```

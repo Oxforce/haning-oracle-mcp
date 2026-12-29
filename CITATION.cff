@@ -20,18 +20,18 @@ authors:
 license: Apache-2.0
 preferred-citation:
   type: report
-  title: "An Open Oracle-Bone Inscription Corpus and a Leakage-Aware Evaluation of LLM-Assisted Evidence Review: Data, Protocol, and Negative Results (Technical Report v1)"
+  title: "An Open Oracle-Bone Inscription Corpus and a Leakage-Aware Evaluation of LLM-Assisted Evidence Review: Data, Protocol, Pre-Registered Open-World Control, and Negative Results (Technical Report v1.1)"
   authors:
     - name: "Haning"
       orcid: "https://orcid.org/0009-0008-6783-7311"
   year: 2026
   month: 12
-  version: "1.0.0"
-  number: "PUB-001 v1.0.0"
+  version: "1.1.0"
+  number: "PUB-001 v1.1.0"
   publisher:
     name: "Zenodo"
-  doi: "10.5281/zenodo.25680581"
-  url: "https://doi.org/10.5281/zenodo.25680581"
+  doi: "10.5281/zenodo.25741105"
+  url: "https://doi.org/10.5281/zenodo.25741105"
 references:
   - type: data
     title: "HANING Open Clean Oracle-Bone Inscription SQLite Corpus (obi_public_clean.sqlite, Build 9fa1685fea68)"
