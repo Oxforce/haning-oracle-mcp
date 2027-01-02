@@ -3,8 +3,12 @@
 [![Software DOI](https://img.shields.io/badge/Software_DOI-10.5281%2Fzenodo.25680534-007ec6.svg)](https://doi.org/10.5281/zenodo.25680534)
 [![Dataset DOI](https://img.shields.io/badge/Dataset_DOI-10.5281%2Fzenodo.25680561-007ec6.svg)](https://doi.org/10.5281/zenodo.25680561)
 [![Report DOI](https://img.shields.io/badge/Report_DOI-10.5281%2Fzenodo.25741105-007ec6.svg)](https://doi.org/10.5281/zenodo.25741105)
+[![Preprint DOI](https://img.shields.io/badge/Preprint_DOI-10.5281%2Fzenodo.25871021-007ec6.svg)](https://doi.org/10.5281/zenodo.25871021)
 [![OSF T0 Lock](https://img.shields.io/badge/OSF_T0-10.17605%2FOSF.IO%2FEP7FG-337ab7.svg)](https://doi.org/10.17605/OSF.IO/EP7FG)
 [![OSF A3 Pre-Reg](https://img.shields.io/badge/OSF_A3-10.17605%2FOSF.IO%2FFB7YX-337ab7.svg)](https://doi.org/10.17605/OSF.IO/FB7YX)
+[![OSF J38KT](https://img.shields.io/badge/OSF_118-10.17605%2FOSF.IO%2FJ38KT-337ab7.svg)](https://doi.org/10.17605/OSF.IO/J38KT)
+[![MODEL-001](https://img.shields.io/badge/MODEL--001-v0.1.0-755300.svg)](https://huggingface.co/Oxforce/shang-siglip2-lora-open)
+[![Visual search Space](https://img.shields.io/badge/Space-v0.2.0-755300.svg)](https://huggingface.co/spaces/Oxforce/shang-glyph-neighbors)
 
 **用 AI 探索古老文明——知来处，方见未来。**<br>
 *Exploring ancient civilizations with AI — understanding where we came from to illuminate what lies ahead.*
@@ -16,10 +20,17 @@ An open, traceable corpus of Late Shang oracle-bone inscriptions with 10,077 pie
 | 入口 · Access | 详情 · Details |
 |---|---|
 | 在线检索 · Web | <https://oracle.haning.me/> · [开放校读与核对清单 / Open Review Notes](https://oracle.haning.me/notes) |
+| 卜辞对读 · Parallel inscriptions | [卜辞平行句与同位字比对 / Compare aligned passages](https://oracle.haning.me/parallel) |
+| 双引擎查形 · Visual search | [Hugging Face Space v0.2.0](https://huggingface.co/spaces/Oxforce/shang-glyph-neighbors) · 1,479 个公开已知字头 / 1,479 known heads · Open-LoRA / Frozen + CSLS |
+| 纯公开标准字形子集（Open-LoRA）· Adapter | [MODEL-001 v0.1.0](https://huggingface.co/Oxforce/shang-siglip2-lora-open) · `best.pt` · 4.5 MiB · CC BY 4.0 |
 | 免安装远程 MCP · Remote MCP (read-only) | `https://oracle.haning.me/mcp` |
 | 离线数据库 · Offline DB | [Release `v0.1.0`](https://github.com/Oxforce/haning-oracle-mcp/releases/tag/v0.1.0) · `obi_public_clean.sqlite` · 59.54 MiB · build `9fa1685fea68` |
 | 公开基准 · Benchmark | [561 heads / 1,237 sub-codes](https://github.com/Oxforce/haning-oracle-mcp/blob/main/benchmarks/route1_public_splits.json) · [M3b 负结果 / Negative result](https://github.com/Oxforce/haning-oracle-mcp/blob/main/benchmarks/BENCHMARK_AND_M3B_REPORT.md) |
 | 维护者 · Maintainers | [Haning](https://haning.me/), Zoe, Mercury · 非营利公益项目 / non-profit public-interest project |
+
+`SW-001` 只提供公开清洁层的检索软件与只读 MCP，`DATA-001` 单独归档开放清洁数据。查形演示与权重在 Hugging Face 独立发布，均采用 CC BY 4.0。公开权重只用公开标准字形训练。查形结果仅供比对已知字形。
+
+`SW-001` provides retrieval software and a read-only MCP server for the open corpus. `DATA-001` archives the clean data separately. Hugging Face hosts the CC BY 4.0 demo and adapter. The adapter was trained solely on openly licensed standard glyphs. The demo compares known glyphs.
 
 > 本库不发布未识字的释读结论，不分发拓片原图和整片摹本。“已释 / 未释”均转述上游平台标注，不代表学界定论。
 >
@@ -150,24 +161,28 @@ python3 -B examples/review_evidence.py examples/evidence_packs/hftl4m18q0.json -
 
 ## Zenodo 永久存档与规范引用 / Zenodo Permanent Archives & Citation
 
-本项目已通过 CERN Zenodo 按许可边界手工分包完成永久归档并签发 DataCite DOI（ORCID: [0009-0008-6783-7311](https://orcid.org/0009-0008-6783-7311)）。三份 Zenodo 归档的 `SHA256SUMS` 均附个人 GPG 签名（`ed25519/7BB3E18B4B89CC07`，指纹 `E40F BDD7 D6B1 99AB 4CFD 5C14 7BB3 E18B 4B89 CC07`）及同包公钥 `haning-gpg-public.asc`。
+本项目已通过 CERN Zenodo 按许可边界手工分包完成永久归档并签发 DataCite DOI（ORCID: [0009-0008-6783-7311](https://orcid.org/0009-0008-6783-7311)）。四份 Zenodo 归档的 `SHA256SUMS` 均附个人 GPG 签名（`ed25519/7BB3E18B4B89CC07`，指纹 `E40F BDD7 D6B1 99AB 4CFD 5C14 7BB3 E18B 4B89 CC07`）及同包公钥 `haning-gpg-public.asc`。
 
-This project maintains separate permanent archives on CERN Zenodo by licence boundary with DataCite DOIs (ORCID: [0009-0008-6783-7311](https://orcid.org/0009-0008-6783-7311)). All three Zenodo records include GPG-signed `SHA256SUMS.asc` manifests (`ed25519/7BB3E18B4B89CC07`, fingerprint `E40F BDD7 D6B1 99AB 4CFD 5C14 7BB3 E18B 4B89 CC07`) and `haning-gpg-public.asc`.
+This project maintains separate permanent archives on CERN Zenodo by licence boundary with DataCite DOIs (ORCID: [0009-0008-6783-7311](https://orcid.org/0009-0008-6783-7311)). All four Zenodo records include GPG-signed `SHA256SUMS.asc` manifests (`ed25519/7BB3E18B4B89CC07`, fingerprint `E40F BDD7 D6B1 99AB 4CFD 5C14 7BB3 E18B 4B89 CC07`) and `haning-gpg-public.asc`.
 
 | 归档项 · Record | 版本 · Version | 许可 · Licence | 版本 DOI · Version DOI | 概念 DOI · Concept DOI |
 |---|---|---|---|---|
 | 开源软件与只读 MCP / Software (`SW-001`) | `v0.1.0` | Apache-2.0 | [10.5281/zenodo.25680534](https://doi.org/10.5281/zenodo.25680534) | [10.5281/zenodo.25680533](https://doi.org/10.5281/zenodo.25680533) |
 | 开放清洁数据库 / Clean Corpus (`DATA-001`) | `v0.1.0` | CC BY 4.0 / Apache-2.0 | [10.5281/zenodo.25680561](https://doi.org/10.5281/zenodo.25680561) | [10.5281/zenodo.25680560](https://doi.org/10.5281/zenodo.25680560) |
 | 技术报告与双复核包 / Report & Review Bundles (`PUB-001`) | `v1.1.0` | CC BY 4.0 | [10.5281/zenodo.25741105](https://doi.org/10.5281/zenodo.25741105)（初版 `v1.0.0`: [25680581](https://doi.org/10.5281/zenodo.25680581)） | [10.5281/zenodo.25680580](https://doi.org/10.5281/zenodo.25680580) |
+| 视觉微调与单图检索预印本 / Glyph Retrieval Preprint (`PUB-002`) | `v1.0.0` | CC BY 4.0 | [10.5281/zenodo.25871021](https://doi.org/10.5281/zenodo.25871021) | [10.5281/zenodo.25871020](https://doi.org/10.5281/zenodo.25871020) |
 | 事前哈希承诺时间锁 / T0 Hash Lock (OSF) | `T0` | CC BY 4.0 | [10.17605/OSF.IO/EP7FG](https://doi.org/10.17605/OSF.IO/EP7FG) | — |
 | 独立开世界对照预注册 / A3 Open-World Pre-Reg (OSF) | `A3-v1` | CC BY 4.0 | [10.17605/OSF.IO/FB7YX](https://doi.org/10.17605/OSF.IO/FB7YX) | — |
+| 118 字独立开世界对照预注册 / Paired Visual Test (OSF J38KT) | `2026-12-31` | CC BY 4.0 | [10.17605/OSF.IO/J38KT](https://doi.org/10.17605/OSF.IO/J38KT) | — |
 
-引用软件或数据请注明版本与构建号（`v0.1.0`, build `9fa1685fea68`；GitHub Release `v0.1.0` 发布于 `2026-12-13`，Zenodo 永久归档与 `CITATION.cff` `date-released` 记为 DataCite DOI 签发日 `2026-12-27`），并按 [DATA_LICENSE.md](https://github.com/Oxforce/haning-oracle-mcp/blob/main/DATA_LICENSE.md) 署名上游来源；引用方法、协议与评测结果请优先引用最新技术报告 `PUB-001 v1.1.0`（亦可点击仓库右侧 **Cite this repository** 获取 `CITATION.cff`）：
+引用软件或数据请注明版本与构建号（`v0.1.0`, build `9fa1685fea68`；GitHub Release `v0.1.0` 发布于 `2026-12-13`，Zenodo 永久归档与 `CITATION.cff` `date-released` 记为 DataCite DOI 签发日 `2026-12-27`），并按 [DATA_LICENSE.md](https://github.com/Oxforce/haning-oracle-mcp/blob/main/DATA_LICENSE.md) 署名上游来源；证据审查与协议请引用技术报告 `PUB-001 v1.1.0`，视觉检索与 118 字对照请引用预印本 `PUB-002 v1.0.0`。仓库右侧 **Cite this repository** 可获取 `CITATION.cff`。
 
 **GB/T 7714-2015**
 
 ```text
 Haning. 开放甲骨文辞例库与大模型辅助证据审查的含先验探针评测：数据、协议、预注册开世界对照与负结果（技术报告 v1.1）[R/OL]. Version 1.1.0. Zenodo, 2026-12-29[2026-12-29]. https://doi.org/10.5281/zenodo.25741105.
+
+HANING. When Does Adaptation Help Oracle-Bone Glyph Retrieval? Evidence from Multiple Specimens and Single Drawings [EB/OL]. v1.0.0. Zenodo, 2027-01-01. https://doi.org/10.5281/zenodo.25871021.
 ```
 
 **BibTeX**
@@ -184,6 +199,17 @@ Haning. 开放甲骨文辞例库与大模型辅助证据审查的含先验探针
   doi = {10.5281/zenodo.25741105},
   url = {https://doi.org/10.5281/zenodo.25741105},
   month = {12}
+}
+
+@misc{haning2027oracle_pub002,
+  author = {Haning},
+  title = {{When Does Adaptation Help Oracle-Bone Glyph Retrieval? Evidence from Multiple Specimens and Single Drawings}},
+  publisher = {Zenodo},
+  year = {2027},
+  version = {1.0.0},
+  note = {Preprint, PUB-002 v1.0.0},
+  doi = {10.5281/zenodo.25871021},
+  url = {https://doi.org/10.5281/zenodo.25871021}
 }
 ```
 

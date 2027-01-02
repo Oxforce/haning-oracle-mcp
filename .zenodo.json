@@ -38,6 +38,11 @@
       "identifier": "10.5281/zenodo.25741105",
       "relation": "isDocumentedBy",
       "resource_type": "publication-report"
+    },
+    {
+      "identifier": "10.5281/zenodo.25871021",
+      "relation": "isDocumentedBy",
+      "resource_type": "publication-preprint"
     }
   ],
   "version": "0.1.0",

@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "引用本软件或数据请注明版本和构建号，并按 DATA_LICENSE.md 署名所用数据；引用方法与评测结果请优先引用 preferred-citation。"
+message: "引用本软件或数据请注明版本和构建号，并按 DATA_LICENSE.md 署名所用数据；证据审查请引用 preferred-citation，视觉检索请引用 references 中的 PUB-002。"
 title: "HANING Oracle Archive & Standard-Library Read-Only MCP Server (haning-oracle-mcp)"
 type: software
 version: "0.1.0"
@@ -33,6 +33,29 @@ preferred-citation:
   doi: "10.5281/zenodo.25741105"
   url: "https://doi.org/10.5281/zenodo.25741105"
 references:
+  - type: report
+    title: "When Does Adaptation Help Oracle-Bone Glyph Retrieval? Evidence from Multiple Specimens and Single Drawings"
+    authors:
+      - name: "Haning"
+        orcid: "https://orcid.org/0009-0008-6783-7311"
+    year: 2027
+    month: 1
+    version: "1.0.0"
+    number: "PUB-002 v1.0.0"
+    publisher:
+      name: "Zenodo"
+    doi: "10.5281/zenodo.25871021"
+    url: "https://doi.org/10.5281/zenodo.25871021"
+    license: CC-BY-4.0
+  - type: software
+    title: "MODEL-001 v0.1.0 — Shang SigLIP2 Open-LoRA adapter"
+    authors:
+      - name: "Haning"
+        orcid: "https://orcid.org/0009-0008-6783-7311"
+    year: 2027
+    version: "0.1.0"
+    url: "https://huggingface.co/Oxforce/shang-siglip2-lora-open"
+    license: CC-BY-4.0
   - type: data
     title: "HANING Open Clean Oracle-Bone Inscription SQLite Corpus (obi_public_clean.sqlite, Build 9fa1685fea68)"
     authors:
